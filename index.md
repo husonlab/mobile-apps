@@ -49,6 +49,7 @@ figure, lay them out and export them in Newick format. The app reports the mathe
 network that is being drawn.
 
 [Details](phylosketch) ·
+[Video: getting started](phylosketch#getting-started) ·
 [Paper](https://doi.org/10.1371/journal.pcbi.1013805) (Huson, PLOS Computational Biology 2025) ·
 [Desktop program](https://github.com/husonlab/phylosketch2) ·
 [Beta on TestFlight](https://testflight.apple.com/join/aI8AMADo) ·

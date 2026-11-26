@@ -21,6 +21,16 @@ your iPhone or iPad. The App Store release follows.
 
 <img src="assets/qr/phylosketch.png" width="160" alt="QR code for the PhyloSketch beta">
 
+## Getting started
+
+A two-minute video (without sound) that shows how to get started with the app:
+
+<video controls playsinline muted preload="metadata" poster="assets/video/phylosketch-getting-started.jpg">
+  <source src="assets/video/phylosketch-getting-started.mp4" type="video/mp4">
+  Your browser does not play the video here:
+  <a href="assets/video/phylosketch-getting-started.mp4">download it</a>.
+</video>
+
 ## Working with files
 
 Documents are kept in the app's own folder on the device. The files tab of the app lists them, and the same

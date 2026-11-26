@@ -16,3 +16,6 @@ programs they are built from are open source and linked from the pages.
   `mobile-support` library (`src/main/resources/mobilesupport/about/`), which is also what the apps show in
   their About pane. Regenerate that file whenever the dependencies change and copy it here.
 - `assets/icons/`: the app icons at 256 px.
+- `assets/video/`: the videos shown on the app pages, each with a poster image of the same name. A video is
+  written without a sound track and with its index at the front, so that it starts before it is fully loaded:
+  `ffmpeg -i in.mp4 -map 0:v -c copy -an -map_metadata -1 -movflags +faststart out.mp4`.

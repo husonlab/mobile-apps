@@ -3,6 +3,15 @@
 
 @import "{{ site.theme }}";
 
+/* a video is as wide as the text column */
+video {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 20px;
+  border: 1px solid #e5e5e5;
+}
+
 /* the notices page holds a long preformatted text: wrap it instead of scrolling sideways */
 pre {
   white-space: pre-wrap;
