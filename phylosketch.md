@@ -16,7 +16,7 @@ Newick format and laid out automatically.
 **Desktop program:** [github.com/husonlab/phylosketch2](https://github.com/husonlab/phylosketch2) (GPL 3).
 
 **Beta testing:** join through TestFlight at
-[testflight.apple.com/join/aI8AMADo](https://testflight.apple.com/join/aI8AMADo), or scan the code below with
+[https://testflight.apple.com/join/f1D4RbRp](https://testflight.apple.com/join/f1D4RbRp), or scan the code below with
 your iPhone or iPad. The App Store release follows.
 
 <img src="assets/qr/phylosketch.png" width="160" alt="QR code for the PhyloSketch beta">
