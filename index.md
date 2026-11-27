@@ -25,7 +25,7 @@ them automatically. Feedback is welcome through TestFlight's own feedback button
 | App | Get it |
 |---|---|
 | SplitsTree App | App Store: [apps.apple.com/app/id6476155107](https://apps.apple.com/app/id6476155107) <br> <img src="assets/qr/splitstree-appstore.png" width="140" alt="QR code for SplitsTree App on the App Store"> |
-| PhyloSketch App | Beta: [testflight.apple.com/join/aI8AMADo](https://testflight.apple.com/join/aI8AMADo) <br> <img src="assets/qr/phylosketch.png" width="140" alt="QR code for the PhyloSketch beta"> |
+| PhyloSketch App | Beta: [https://testflight.apple.com/join/f1D4RbRp](https://testflight.apple.com/join/f1D4RbRp) <br> <img src="assets/qr/phylosketch.png" width="140" alt="QR code for the PhyloSketch beta"> |
 | CatReNet App | Beta: [testflight.apple.com/join/uzWuC2ju](https://testflight.apple.com/join/uzWuC2ju) <br> <img src="assets/qr/catrenet.png" width="140" alt="QR code for the CatReNet beta"> |
 | PhyloParallelograms App | Beta: [testflight.apple.com/join/MugknuQW](https://testflight.apple.com/join/MugknuQW) <br> <img src="assets/qr/phyloparallelograms.png" width="140" alt="QR code for the PhyloParallelograms beta"> |
 
@@ -52,7 +52,7 @@ network that is being drawn.
 [Video: getting started](phylosketch#getting-started) ·
 [Paper](https://doi.org/10.1371/journal.pcbi.1013805) (Huson, PLOS Computational Biology 2025) ·
 [Desktop program](https://github.com/husonlab/phylosketch2) ·
-[Beta on TestFlight](https://testflight.apple.com/join/aI8AMADo) ·
+[Beta on TestFlight](https://testflight.apple.com/join/f1D4RbRp)·
 App Store: coming soon
 
 ## <img src="assets/icons/catrenet.png" width="48" alt="" style="vertical-align: middle"> CatReNet App
